@@ -7,7 +7,7 @@ Aug-18th
 
 Aug 25th
 1. checked the supported operators using node js scripts on mongodb
-2. superset does not mongodb -- try working with atlas -- felt like not worth exploring
-3. decided to explore spark delta lake. This framework provides flexibility in using various processing engine and different types of distributed storage options
+2. superset does not work with mongodb -- try working with atlas. On reading, we felt like not worth exploring
+3. decided to explore spark delta lake. This framework provides flexibility in using a variety of processing engine and different types of distributed storage options
 3. In the next meeting: discuss more about the various features of delta lake + connectivity with apache superset.
-4. have to finalize the architecture within 2 weeks.
+4. We have to finalize the architecture within 2 weeks.
